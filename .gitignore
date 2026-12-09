@@ -1,0 +1,14 @@
+# Ignore all environment files
+.env
+.env.*
+
+# Allow example environment files
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
